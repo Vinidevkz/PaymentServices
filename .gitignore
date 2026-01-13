@@ -1,0 +1,27 @@
+# Compilados Java
+*.class
+
+# Pastas de build
+/bin/
+/target/
+/out/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.swp
+
+# IDEs
+# Eclipse
+.project
+.classpath
+.settings/
+
+# IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
